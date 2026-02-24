@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta name="theme-color" content="#0b0f0a" />
+  <title>ASCENSÃO OS</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="app" class="app">
+    <header id="hud" class="hud" role="button" tabindex="0" aria-label="Abrir painel HUD"></header>
+    <main id="view" class="view" tabindex="-1"></main>
+    <nav id="tabs" class="tabs" aria-label="Navegação"></nav>
+    <div id="modalRoot" class="modalRoot" aria-live="polite"></div>
+    <div id="toastRoot" class="toastRoot" aria-live="polite"></div>
+    <div id="overlayRoot" class="overlayRoot" aria-live="polite"></div>
+    <div id="bootRoot" class="bootRoot" aria-live="polite"></div>
+  </div>
+
+  <noscript>
+    <div style="padding:16px;color:#e7ffe1;background:#071006;font-family:monospace">
+      Este app precisa de JavaScript para renderizar a interface.
+    </div>
+  </noscript>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
